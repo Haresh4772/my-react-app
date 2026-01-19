@@ -1,0 +1,46 @@
+/* full screen background */
+.app {
+  height: 100vh;
+  width: 100vw;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: background 0.3s ease;
+}
+
+/* light theme */
+.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* dark theme */
+.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* button styling */
+.theme-btn {
+  padding: 14px 30px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #4f46e5;
+  color: white;
+
+  transition: all 0.25s ease;
+
+  &:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+  }
+}
